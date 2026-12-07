@@ -1,1 +1,1 @@
-# morgage-calculator
+# mortgage-calculator
